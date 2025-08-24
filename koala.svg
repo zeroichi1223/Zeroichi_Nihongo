@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <rect width="240" height="160" fill="#F5F7FA"/>
+  <g transform="translate(120,80)">
+    <ellipse rx="70" ry="54" fill="#B7C1C8"/>
+    <ellipse cx="-60" cy="-6" rx="30" ry="30" fill="#9AA6AD"/>
+    <ellipse cx="60" cy="-6" rx="30" ry="30" fill="#9AA6AD"/>
+    <circle cx="-24" cy="-8" r="10" fill="#2F3A40"/>
+    <circle cx="24" cy="-8" r="10" fill="#2F3A40"/>
+    <ellipse cy="14" rx="16" ry="22" fill="#2F3A40"/>
+    <path d="M -18 24 Q 0 34 18 24" fill="none" stroke="#2F3A40" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="120" y="150" text-anchor="middle" font-size="16" fill="#2F3A40">コアラ日本語</text>
+</svg>

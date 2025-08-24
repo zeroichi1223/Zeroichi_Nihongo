@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>コアラ日本語</title>
+  <link rel="icon" href="koala.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2F3A40">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="koala.svg" alt="koala" width="40" height="40">
+    <h1>コアラ日本語</h1>
+    <div id="stats"></div>
+  </header>
+
+  <main>
+    <section id="card" class="card" tabindex="0" aria-live="polite">
+      <div class="front">
+        <h2 id="wordJa"></h2>
+        <p id="kana"></p>
+        <p id="romaji" class="hint"></p>
+        <p class="tap">タップで意味を見る</p>
+      </div>
+      <div class="back hidden">
+        <h2 id="english"></h2>
+        <p id="exJa"></p>
+        <p id="exEn" class="hint"></p>
+      </div>
+    </section>
+
+    <div class="buttons">
+      <button id="again">× again</button>
+      <button id="hard">hard</button>
+      <button id="good">good</button>
+      <button id="easy">easy</button>
+    </div>
+  </main>
+
+  <footer>
+    <button id="reset">学習データ初期化</button>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
